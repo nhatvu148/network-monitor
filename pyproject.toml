@@ -1,0 +1,27 @@
+[project]
+authors = [
+  {name = "Nhat-Vu Nguyen", email = "nhatvu148@gmail.com"},
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Intended Audience :: System Administrators",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: POSIX :: Linux",
+  "Operating System :: MacOS",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: System :: Networking :: Monitoring",
+  "Topic :: Security",
+  "Topic :: Internet",
+]
+dependencies = [
+  "requests>=2.32.5",
+]
+description = "A sophisticated network traffic monitoring tool with intelligent IP geolocation lookup and loop detection"
+keywords = ["network", "monitoring", "traffic", "ip-geolocation", "tcpdump", "security"]
+license = {text = "MIT"}
+name = "network-monitor"
+readme = "README.md"
+requires-python = ">=3.12"
+version = "0.1.0"
